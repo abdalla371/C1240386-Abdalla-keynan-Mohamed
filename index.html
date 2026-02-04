@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Brew &amp; Bite Café | Fresh Coffee &amp; Bites</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body data-page="home">
+    <!-- Header / Navigation -->
+    <header class="main-header">
+      <div class="container nav-container">
+        <a href="index.html" class="logo"> Brew<span>&amp;</span>Bite </a>
+
+        <nav class="nav" id="nav">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="products.html" class="nav-link">Menu</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+
+            <li>
+              <a href="signup.html" class="nav-link btn btn-sm btn-outline"
+                >Sign Up</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-right">
+          <a href="products.html" class="cart-link">
+            <span class="cart-icon">Cart</span>
+            <span class="cart-count-badge" id="cart-count">0</span>
+          </a>
+          <button
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-label="Toggle navigation"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">Fresh. Local. Cozy.</p>
+          <h1>Your Neighborhood Cafeteria for Coffee &amp; Comfort</h1>
+          <p class="hero-text">
+            Discover hand‑crafted coffee, fresh pastries, and warm meals. Order
+            online or drop by our cozy corner in town.
+          </p>
+          <div class="hero-actions">
+            <a href="products.html" class="btn btn-primary">View Menu</a>
+            <a href="signup.html" class="btn btn-ghost">Create an Account</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <strong>7am – 10pm</strong>
+              <span>Every day</span>
+            </div>
+            <div>
+              <strong>Free Wi‑Fi</strong>
+              <span>Stay &amp; study</span>
+            </div>
+            <div>
+              <strong>Online Orders</strong>
+              <span>Pickup or dine‑in</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="hero-img-main"></div>
+          <div class="hero-card">
+            <h3>Today’s Special</h3>
+            <p>Caramel Latte + Almond Croissant</p>
+            <p class="price-tag">$5.99</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Choose Brew &amp; Bite Café?</h2>
+          <p>We blend quality ingredients with a welcoming atmosphere.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="feature-card">
+            <h3>Freshly Brewed</h3>
+            <p>
+              Our beans are locally roasted every week and brewed fresh for
+              every order to bring out the best aroma and flavor.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Cozy Space</h3>
+            <p>
+              Comfortable seating, soft lighting, and curated music. Perfect for
+              studying, meetings, or relaxing.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Made with Love</h3>
+            <p>
+              Our chefs prepare pastries and meals daily, using seasonal
+              ingredients and recipes crafted in‑house.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Favorites</h2>
+          <p>Try our most‑loved drinks and bites.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div
+              class="product-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="product-body">
+              <h3>Classic Cappuccino</h3>
+              <p>Rich espresso topped with velvety milk foam.</p>
+              <div class="product-footer">
+                <span class="product-price">$3.99</span>
+                <a href="products.html" class="btn btn-sm btn-primary">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div
+              class="product-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="product-body">
+              <h3>Veggie Panini</h3>
+              <p>Grilled veggies with melted cheese on ciabatta.</p>
+              <div class="product-footer">
+                <span class="product-price">$6.49</span>
+                <a href="products.html" class="btn btn-sm btn-primary">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div
+              class="product-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1481391032119-d89fee407e44?auto=format&fit=crop&w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="product-body">
+              <h3>Chocolate Croissant</h3>
+              <p>Flaky pastry filled with dark chocolate.</p>
+              <div class="product-footer">
+                <span class="product-price">$2.49</span>
+                <a href="products.html" class="btn btn-sm btn-primary">Order</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Visit Us -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Visit Us</h2>
+          <p>
+            Brew &amp; Bite Café<br />
+            123 Coffee Street<br />
+            Your City, Your Country
+          </p>
+          <p>
+            <strong>Opening Hours:</strong><br />Mon – Sun: 7:00am – 10:00pm
+          </p>
+          <p>
+            <strong>Phone:</strong> +123 456 7890<br /><strong>Email:</strong>
+            hello@brewandbite.com
+          </p>
+        </div>
+        <!-- <div>
+          <h2>Quick Contact</h2>
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="c-name">Name</label>
+              <input type="text" id="c-name" placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label for="c-email">Email</label>
+              <input type="email" id="c-email" placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="c-message">Message</label>
+              <textarea
+                id="c-message"
+                rows="4"
+                placeholder="How can we help you?"
+              ></textarea>
+            </div>
+            <button type="button" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>-->
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="year"></span> Brew &amp; Bite Café. All rights
+          reserved.
+        </p>
+        <p class="footer-small">
+          Demo website – front‑end only. Replace text and images with your own
+          content.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

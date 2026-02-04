@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Brew &amp; Bite Café | Menu &amp; Products</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body data-page="products">
+    <!-- Header -->
+    <header class="main-header">
+      <div class="container nav-container">
+        <a href="index.html" class="logo"> Brew<span>&amp;</span>Bite </a>
+
+        <nav class="nav" id="nav">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="products.html" class="nav-link active">Menu</a></li>
+            <li><a href="index.html#about" class="nav-link">About</a></li>
+            <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+
+            <li>
+              <a href="signup.html" class="nav-link btn btn-sm btn-outline"
+                >Sign Up</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-right">
+          <a href="products.html" class="cart-link">
+            <span class="cart-icon">Cart</span>
+            <span class="cart-count-badge" id="cart-count">0</span>
+          </a>
+          <button
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-label="Toggle navigation"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Menu Hero -->
+    <section class="sub-hero">
+      <div class="container">
+        <h1>Our Menu</h1>
+        <p>
+          Pick your favorite drink, pastry, or meal and add it to your cart.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="section">
+      <div class="container">
+        <!-- <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="coffee">Coffee</button>
+          <button class="filter-btn" data-filter="tea">Tea</button>
+          <button class="filter-btn" data-filter="pastry">Pastries</button>
+          <button class="filter-btn" data-filter="meal">Meals</button>
+        </div> -->
+
+        <!-- Products Grid -->
+        <div class="product-grid">
+          <!-- Coffee -->
+          <article class="product-card" data-category="coffee">
+            <div
+              class="product-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="product-body">
+              <h3>Espresso</h3>
+              <p>Bold, concentrated shot of coffee perfection.</p>
+              <div class="product-footer">
+                <span class="product-price">$2.49</span>
+                <button
+                  class="btn btn-sm btn-primary add-to-cart"
+                  data-name="Espresso"
+                  data-price="2.49"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="coffee">
+            <div
+              class="product-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="product-body">
+              <h3>Vanilla Latte</h3>
+              <p>Smooth espresso with steamed milk and vanilla syrup.</p>
+              <div class="product-footer">
+                <span class="product-price">$4.29</span>
+                <button
+                  class="btn btn-sm btn-primary add-to-cart"
+                  data-name="Vanilla Latte"
+                  data-price="4.29"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="coffee">
+            <div
+              class="product-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="product-body">
+              <h3>Mocha</h3>
+              <p>Chocolate, espresso, and milk topped with cream.</p>
+              <div class="product-footer">
+                <span class="product-price">$4.59</span>
+                <button
+                  class="btn btn-sm btn-primary add-to-cart"
+                  data-name="Mocha"
+                  data-price="4.59"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tea -->
+          <article class="product-card" data-category="tea">
+            <div
+              class="product-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="product-body">
+              <h3>Mint Green Tea</h3>
+              <p>Refreshing green tea infused with mint leaves.</p>
+              <div class="product-footer">
+                <span class="product-price">$2.99</span>
+                <button
+                  class="btn btn-sm btn-primary add-to-cart"
+                  data-name="Mint Green Tea"
+                  data-price="2.99"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="tea">
+            <div
+              class="product-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="product-body">
+              <h3>Chai Latte</h3>
+              <p>Spiced black tea with steamed milk and foam.</p>
+              <div class="product-footer">
+                <span class="product-price">$3.79</span>
+                <button
+                  class="btn btn-sm btn-primary add-to-cart"
+                  data-name="Chai Latte"
+                  data-price="3.79"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pastries -->
+          <article class="product-card" data-category="pastry">
+            <div
+              class="product-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="product-body">
+              <h3>Blueberry Muffin</h3>
+              <p>Soft muffin packed with fresh blueberries.</p>
+              <div class="product-footer">
+                <span class="product-price">$2.29</span>
+                <button
+                  class="btn btn-sm btn-primary add-to-cart"
+                  data-name="Blueberry Muffin"
+                  data-price="2.29"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="pastry">
+            <div
+              class="product-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="product-body">
+              <h3>Cinnamon Roll</h3>
+              <p>Soft roll with cinnamon swirl and icing.</p>
+              <div class="product-footer">
+                <span class="product-price">$2.59</span>
+                <button
+                  class="btn btn-sm btn-primary add-to-cart"
+                  data-name="Cinnamon Roll"
+                  data-price="2.59"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Meals -->
+          <article class="product-card" data-category="meal">
+            <div
+              class="product-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="product-body">
+              <h3>Grilled Chicken Sandwich</h3>
+              <p>Marinated chicken with lettuce and tomato on brioche.</p>
+              <div class="product-footer">
+                <span class="product-price">$7.99</span>
+                <button
+                  class="btn btn-sm btn-primary add-to-cart"
+                  data-name="Grilled Chicken Sandwich"
+                  data-price="7.99"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="meal">
+            <div
+              class="product-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="product-body">
+              <h3>Garden Salad Bowl</h3>
+              <p>Fresh greens, veggies, and vinaigrette dressing.</p>
+              <div class="product-footer">
+                <span class="product-price">$6.99</span>
+                <button
+                  class="btn btn-sm btn-primary add-to-cart"
+                  data-name="Garden Salad Bowl"
+                  data-price="6.99"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="cart-note">
+          Note: This is a front‑end demo. Cart is stored locally in your browser
+          only.
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="year"></span> Brew &amp; Bite Café. All rights
+          reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
